@@ -15,6 +15,7 @@ Most of my recent work is AI-native: retrieval pipelines, agentic workflows and 
 wrapped in products people can actually use. TypeScript and Python day to day, Next.js on the web,
 React Native on Android, Solidity on-chain.
 
+
 <br />
 
 <a href="https://codex-tech.vercel.app">
