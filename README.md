@@ -11,7 +11,6 @@
 <a href="https://kodex-teck.vercel.app">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=0891B2&center=true&vCenter=true&width=780&lines=Premium+Digital+Solutions;Web+Development;Mobile+App+Development;AI+%26+Automation;Blockchain+%26+Web3" alt="KodexTeck — Premium Digital Solutions" />
 </a>
-
 **Code. Design. Scale.**
 
 KodexTeck is a premium digital technology brand founded by **Obiora Chibuike Praise** —
